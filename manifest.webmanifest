@@ -1,0 +1,65 @@
+{
+ "id": "./",
+ "name": "متتبع قضاء الصلوات",
+ "short_name": "قضاء الصلوات",
+ "lang": "ar",
+ "dir": "rtl",
+ "display": "standalone",
+ "orientation": "portrait",
+ "start_url": "./",
+ "scope": "./",
+ "background_color": "#2e8b66",
+ "theme_color": "#2e8b66",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "الملخص",
+   "url": "./#summary",
+   "icons": [
+    {
+     "src": "icon-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  },
+  {
+   "name": "القضاء",
+   "url": "./#prayers",
+   "icons": [
+    {
+     "src": "icon-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  },
+  {
+   "name": "الإحصائيات",
+   "url": "./#stats",
+   "icons": [
+    {
+     "src": "icon-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  }
+ ]
+}
